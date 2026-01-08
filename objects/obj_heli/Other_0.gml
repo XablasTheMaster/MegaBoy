@@ -1,0 +1,1 @@
+if(ataquei) instance_destroy();
